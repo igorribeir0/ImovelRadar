@@ -1,5 +1,7 @@
 # 🏠 ImóvelRadar
 
+**English overview:** Real estate data engineering project focused on listing collection, normalization, historical tracking and market intelligence using C# and .NET.
+
 > Plataforma de inteligência imobiliária para coleta, normalização,
 > histórico, análise de mercado e identificação de oportunidades.
 
